@@ -1,4 +1,4 @@
-# NILIMESH SMART BANGLA AND ENGLISH WRITER — V5
+# NILIMESH SMART BANGLA AND ENGLISH WRITER — V6
 
 ## Upload to a NEW GitHub repository
 Upload every file from this folder to the repository root. Do not upload only the ZIP.
@@ -29,3 +29,6 @@ Wait for the Pages deployment to finish. Open the published HTTPS address.
 - Browser print page numbering and header/footer behavior varies. Always inspect print preview.
 - Custom font upload is local to this browser. SutonnyMJ is a legacy ANSI font; Unicode Bangla needs a Unicode font or a separate converter.
 - Voice typing depends on browser/device speech recognition support and may require internet.
+
+
+V6 redesign: Google Docs-inspired mobile workspace with compact quick toolbar, larger writing page, and grouped collapsible settings panels. All V5 controls remain available.
