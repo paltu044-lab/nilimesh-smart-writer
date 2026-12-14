@@ -1,4 +1,4 @@
-# NILIMESH SMART BANGLA AND ENGLISH WRITER — V6
+# NILIMESH SMART BANGLA AND ENGLISH WRITER — V7
 
 ## Upload to a NEW GitHub repository
 Upload every file from this folder to the repository root. Do not upload only the ZIP.
@@ -9,7 +9,7 @@ Then open Settings → Pages → Deploy from a branch → `main` → `/(root)` �
 Wait for the Pages deployment to finish. Open the published HTTPS address.
 
 ## Included features
-- Bangla/English writing editor, font choices and custom font upload
+- Bangla/English writing editor, including Times New Roman, font choices and custom font upload
 - Bold, italic, underline, alignment, text colour and highlight
 - Ordered/bullet lists and nested-number helper
 - One/two/three columns and column gap
