@@ -34,4 +34,4 @@ Wait for the Pages deployment to finish. Open the published HTTPS address.
 V6 redesign: Google Docs-inspired mobile workspace with compact quick toolbar, larger writing page, and grouped collapsible settings panels. All V5 controls remain available.
 
 
-V8 আপডেট: পৃষ্ঠা ও বিন্যাস অংশে ৫ মিমি এবং ১০ মিমি মার্জিন যোগ করা হয়েছে। নির্বাচিত মার্জিন PDF/প্রিন্টেও প্রয়োগ হবে।
+V8 update: Added 5 mm and 10 mm page margin choices. Upload all files from this ZIP to the repository root, replacing files with the same names.
